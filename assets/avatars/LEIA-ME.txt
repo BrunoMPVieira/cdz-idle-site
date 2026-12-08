@@ -1,0 +1,3 @@
+Coloque aqui suas próprias imagens de perfil (PNG quadrado).
+Nomes: pegasus.png, dragon.png, cygnus.png, phoenix.png, andromeda.png,
+aries_gold.png ... pisces_gold.png, pegasus_divine.png ... andromeda_divine.png
