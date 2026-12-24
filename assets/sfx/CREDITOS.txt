@@ -1,0 +1,8 @@
+Sons de luta (pasta golpe/)
+
+"Oculus Audio Pack 01", de Oculus VR, LLC
+https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/
+Licença Creative Commons Attribution 4.0 (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+Com alterações: os sons foram cortados, filtrados, somados em camadas e regravados em mp3.
+
+Os demais sons usados na pasta golpe/ são de domínio público (CC0): ver tools/som_fontes/gravado/CREDITOS.md no repositório do jogo.
