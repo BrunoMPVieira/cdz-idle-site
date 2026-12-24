@@ -6,3 +6,7 @@ Licença Creative Commons Attribution 4.0 (CC BY 4.0): https://creativecommons.o
 Com alterações: os sons foram cortados, filtrados, somados em camadas e regravados em mp3.
 
 Os demais sons usados na pasta golpe/ são de domínio público (CC0): ver tools/som_fontes/gravado/CREDITOS.md no repositório do jogo.
+
+Músicas de festa da Vila (pasta music/), com volume ajustado e fim cortado
+"Christmas Evening", de MokkaMusic (No Copyright Music): vila_natal.mp3
+"Sinister" (Horror Trailer Intro), de Infraction (No Copyright Music): vila_halloween.mp3
