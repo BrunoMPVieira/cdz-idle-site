@@ -100,3 +100,10 @@ async function pagina() {
   q("#pix").hidden = false; marca(bs[1]); mostra(+bs[1].dataset.v);
 }
 if (typeof document !== "undefined") pagina();
+
+// ------------------------------------------------------------------ meta (dono, 30/12/2026): o número vem do meta.json, atualizado à mão no repositório do site
+if (typeof document !== "undefined") fetch("meta.json", { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).then((m) => {
+  const atual = Number(m?.atual), alvo = Number(m?.alvo); if (!(alvo > 0) || !(atual >= 0)) return;
+  const reais = (v) => `R$ ${v.toLocaleString("pt-BR", { maximumFractionDigits: 0 })}`, pct = Math.min(100, Math.floor((atual / alvo) * 100)), q = (s) => document.querySelector(s);
+  q("#meta-num").textContent = `${reais(atual)} de ${reais(alvo)}`; q("#meta-pct").textContent = `${pct}%`; q("#meta-barra").style.width = `${pct}%`; q("#meta").hidden = false;
+}).catch(() => { /* sem arquivo: sem barra */ });
